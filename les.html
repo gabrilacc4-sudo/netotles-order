@@ -22,7 +22,7 @@ h1{font-size:26px;font-weight:500;line-height:1.2;text-align:center;margin:6px 0
 .quote{text-align:center;font-style:italic;color:#E3A857;font-size:15px;margin:8px 8px 14px;line-height:1.4}
 .btn{display:block;text-align:center;border-radius:14px;padding:14px;font-size:16px;font-weight:600;margin-top:10px}
 .book{background:#E3A857;color:#2B2118}
-.igl{display:block;margin:10px 0 0!important;text-align:center}.igs{font-size:10px;opacity:.55;margin:6px 0 0!important}.note.resp{font-size:13px;font-weight:500;color:#CFC8BA;margin-top:12px}#cal{background:#0B1620;border:1px solid #2c4152;border-radius:14px;padding:10px 10px 8px;margin:4px 0 2px;user-select:none;-webkit-user-select:none}#cal .cal-h{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px;color:#E8E2D6;font-weight:700;font-size:15px}#cal .cal-h button{width:34px;height:34px;border-radius:50%;border:0;background:#17283A;color:#E8E2D6;font-size:18px;line-height:1;cursor:pointer}#cal .cal-h button[disabled]{opacity:.25;cursor:default}#cal .cal-g{display:grid;grid-template-columns:repeat(7,1fr);gap:2px}#cal .cal-w{font-size:11px;color:#8A97A3;text-align:center;padding:2px 0}#cal .cal-d{height:38px;border:0;background:none;color:#E8E2D6;font:inherit;font-size:14px;border-radius:10px;cursor:pointer;position:relative}#cal .cal-d.cal-sa{color:#E0A458}#cal .cal-d.cal-mu{opacity:.22;cursor:default;pointer-events:none}#cal .cal-d.cal-in{background:rgba(224,164,88,.2);border-radius:0}#cal .cal-d.cal-st,#cal .cal-d.cal-en{background:#E0A458;color:#1A1208;font-weight:800;border-radius:10px}#cal .cal-d.cal-en{background:rgba(224,164,88,.55);color:#1A1208}#cal .cal-d.cal-td::after{content:'';position:absolute;left:50%;bottom:4px;width:4px;height:4px;margin-left:-2px;border-radius:50%;background:#E0A458}#cal .cal-d.cal-bz{opacity:1;color:#F2A395;background:rgba(217,123,106,.2);border:1px solid rgba(217,123,106,.55);cursor:default;pointer-events:none}#cal .cal-sw{display:inline-block;width:12px;height:12px;border-radius:4px;vertical-align:-2px;margin-right:4px;background:rgba(217,123,106,.25);border:1px solid rgba(217,123,106,.7)}#cal .cal-d.cal-nx{opacity:.3;cursor:default;pointer-events:none}#cal .cal-lg{font-size:11.5px;color:#8A97A3;margin:4px 2px 0}
+.igl{display:block;margin:10px 0 0!important;text-align:center}.igs{font-size:10px;opacity:.55;margin:6px 0 0!important}.note.resp{font-size:13px;font-weight:500;color:#CFC8BA;margin-top:12px}#cal button{touch-action:manipulation}#cal{background:#0B1620;border:1px solid #2c4152;border-radius:14px;padding:10px 10px 8px;margin:4px 0 2px;user-select:none;-webkit-user-select:none}#cal .cal-h{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px;color:#E8E2D6;font-weight:700;font-size:15px}#cal .cal-h button{width:34px;height:34px;border-radius:50%;border:0;background:#17283A;color:#E8E2D6;font-size:18px;line-height:1;cursor:pointer}#cal .cal-h button[disabled]{opacity:.25;cursor:default}#cal .cal-g{display:grid;grid-template-columns:repeat(7,1fr);gap:2px}#cal .cal-w{font-size:11px;color:#8A97A3;text-align:center;padding:2px 0}#cal .cal-d{height:38px;border:0;background:none;color:#E8E2D6;font:inherit;font-size:14px;border-radius:10px;cursor:pointer;position:relative}#cal .cal-d.cal-sa{color:#E0A458}#cal .cal-d.cal-mu{opacity:.22;cursor:default;pointer-events:none}#cal .cal-d.cal-in{background:rgba(224,164,88,.2);border-radius:0}#cal .cal-d.cal-st,#cal .cal-d.cal-en{background:#E0A458;color:#1A1208;font-weight:800;border-radius:10px}#cal .cal-d.cal-en{background:rgba(224,164,88,.55);color:#1A1208}#cal .cal-d.cal-td::after{content:'';position:absolute;left:50%;bottom:4px;width:4px;height:4px;margin-left:-2px;border-radius:50%;background:#E0A458}#cal .cal-d.cal-bz{opacity:1;color:#F2A395;background:rgba(217,123,106,.2);border:1px solid rgba(217,123,106,.55);cursor:default;pointer-events:none}#cal .cal-sw{display:inline-block;width:12px;height:12px;border-radius:4px;vertical-align:-2px;margin-right:4px;background:rgba(217,123,106,.25);border:1px solid rgba(217,123,106,.7)}#cal .cal-d.cal-nx{opacity:.3;cursor:default;pointer-events:none}#cal .cal-lg{font-size:11.5px;color:#8A97A3;margin:4px 2px 0}
 #cal .cal-t{font-size:12.5px;color:#C9A56B;margin:7px 2px 0;min-height:16px}
 .row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
 .card{background:#F4EFE6;color:#2B2118;border-radius:14px;padding:14px}
@@ -378,15 +378,18 @@ for(var j=0;j<70;j++){var f=document.createElement('div');f.className='flake';va
 <div class="sec" style="margin:10px 0 4px">ДАТЫ ПРЕБЫВАНИЯ</div><input type="date" id="dt" style="display:none"><div id="cal"></div><div class="gnote" id="outn" style="display:none"></div>
 <div class="fl"><label>Ночей</label><div class="stp"><button class="m" data-k="n" data-d="-1">−</button><span id="v_n">1</span><button data-k="n" data-d="1">+</button></div></div>
 <div class="fl"><label for="tm">Время заезда</label><select id="tm"><option>08:00</option><option>09:00</option><option>10:00</option><option>11:00</option><option>12:00</option><option>13:00</option><option>14:00</option><option selected>15:00</option><option>16:00</option><option>17:00</option><option>18:00</option><option>19:00</option><option>20:00</option><option>21:00</option><option>Другое, уточню</option></select></div>
-<div class="fl"><label>Гостей</label><div class="stp"><button class="m" data-k="g" data-d="-1">−</button><span id="v_g">2</span><button data-k="g" data-d="1">+</button></div></div>
+<div class="fl"><label>Гостей (с 3 лет)</label><div class="stp"><button class="m" data-k="g" data-d="-1">−</button><span id="v_g">2</span><button data-k="g" data-d="1">+</button></div></div>
+<div class="fl"><label>Детей до 3 лет</label><div class="stp"><button class="m" data-k="kd" data-d="-1">−</button><span id="v_kd">0</span><button data-k="kd" data-d="1">+</button></div></div>
 <div class="gnote">Заезд с 15:00, ранний заезд возможен по запросу</div>
-<div class="gnote">Доплату за гостей сверх 6 подскажем в чате</div>
+<div class="gnote" id="gnote_g"></div>
+<div id="gsw" style="display:none;margin-top:8px;padding:10px 12px;border:1px solid #C9A56B;border-radius:12px;font-size:13px;line-height:1.4">Для такой компании подойдёт тариф «Компания»: до 6 гостей без доплаты<br><button type="button" id="gsw_b" style="margin-top:8px;padding:9px 14px;border:0;border-radius:10px;background:#E3A857;color:#1b1206;font-weight:600;font-size:13px">Перейти на «Компанию»</button></div>
 <div class="sec" style="margin:10px 0 2px">ДОБАВИТЬ В ЗАКАЗ</div>
 <div id="exl"></div>
 <div class="gnote" style="margin:6px 0 8px">Повторная затопка чана или бани: мастер, уточните в чате</div>
 </div>
 <div id="pbn"></div><div id="gift" class="gift" style="display:none"></div><div class="sum">
 <div id="s_nights"></div><div class="sr" id="s_roomrow"><span>Проживание</span><span id="s_room">выберите дату</span></div>
+<div class="sr" id="s_gfrow" style="display:none"><span id="s_gfl">Доплата за гостей</span><span id="s_gf"></span></div>
 <div class="sr" id="s_exr" style="display:none"><span>Дополнительно</span><span id="s_ex"></span></div>
 <div class="sr big"><span>Предварительно</span><b id="tsum">—</b></div>
 <div class="pp3">Точную стоимость и свободные даты подтвердим в чате</div>
@@ -415,15 +418,15 @@ if(!dv){document.getElementById('s_room').textContent='выберите дату
 var d=new Date(dv+'T12:00:00'),room=0;for(var i=0;i<S.n;i++){var x=new Date(d);x.setDate(x.getDate()+i);room+=(x.getDay()===6?t.sat:t.base)}
 document.getElementById('s_room').textContent=fmt(room);document.getElementById('tsum').textContent='≈ '+fmt(room+sum);
 return {room:room,sum:sum,d:d}}
-function upd(){document.getElementById('v_n').textContent=S.n;document.getElementById('v_g').textContent=S.g;
+function upd(){document.getElementById('v_n').textContent=S.n;document.getElementById('v_g').textContent=S.g;document.getElementById('v_kd').textContent=S.kids||0;
 EX.forEach(function(e){var el=document.getElementById('x_'+e[0]);if(el)el.textContent=S.x[e[0]]||0});
 var r=calc(),dv=document.getElementById('dt').value,tm=document.getElementById('tm').value,L=[];if(/^\d\d:\d\d$/.test(tm))tm=tm+' (подтвердит диспетчер)';
 L.push('Здравствуйте! Хочу забронировать «'+S.t+'».');
 if(dv){var d=r.d,out=new Date(d);out.setDate(out.getDate()+S.n);L.push('Заезд: '+pad(d.getDate())+'.'+pad(d.getMonth()+1)+'.'+d.getFullYear()+' ('+dow(d)+'), время '+tm);L.push('Выезд: '+pad(out.getDate())+'.'+pad(out.getMonth()+1)+', ночей: '+S.n)}else{L.push('Дату подскажу в чате, время заезда: '+tm)}
-L.push('Гостей: '+S.g);
+L.push('Гостей: '+S.g);if(S.kids)L.push('Детей до 3 лет: '+S.kids);
 var ex=EX.filter(function(e){return S.x[e[0]]}).map(function(e){return e[1].replace(/ \(.*\)/,'')+' ×'+S.x[e[0]]});
 if(ex.length)L.push('Дополнительно: '+ex.join(', '));
-if(r.room!==null)L.push('Предварительный расчёт: '+fmt(r.room+r.sum)+' (проживание '+fmt(r.room)+(r.sum?', допы '+fmt(r.sum):'')+')');
+if(r.room!==null)L.push('Предварительный расчёт: '+fmt(r.room+r.sum+(r.gf||0))+' (проживание '+fmt(r.room)+(r.sum?', допы '+fmt(r.sum):'')+(r.gf?', доплата за гостей '+fmt(r.gf):'')+')');else if(r.gf)L.push('Доплата за гостей: '+fmt(r.gf));
 L.push('Подскажите, свободна ли дата?');
 var q=encodeURIComponent(L.join('\n'));
 document.getElementById('shW').href='https://wa.me/79141796645?text='+q;document.getElementById('shG').href='https://t.me/+79141796645?text='+q}
@@ -436,8 +439,9 @@ document.getElementById('dt').value='';document.getElementById('tm').value='15:0
 var t0=new Date();document.getElementById('dt').min=t0.getFullYear()+'-'+pad(t0.getMonth()+1)+'-'+pad(t0.getDate());
 document.getElementById('sc').scrollTop=0;document.querySelector('#sh .grab').style.opacity='';upd();lock(true)}
 document.getElementById('sh').addEventListener('click',function(ev){var b=ev.target.closest('button');if(!b)return;var dd=+b.dataset.d;
-if(b.dataset.k==='n')S.n=Math.min(7,Math.max(1,S.n+dd));
+if(b.dataset.k==='n')S.n=Math.min(30,Math.max(1,S.n+dd));
 if(b.dataset.k==='g')S.g=Math.min(12,Math.max(1,S.g+dd));
+if(b.dataset.k==='kd')S.kids=Math.min(6,Math.max(0,(S.kids||0)+dd));
 if(b.dataset.x){var e=EX.filter(function(z){return z[0]===b.dataset.x})[0];S.x[e[0]]=Math.min(e[3],Math.max(0,(S.x[e[0]]||0)+dd))}
 upd()});
 document.getElementById('dt').addEventListener('input',upd);document.getElementById('dt').addEventListener('change',upd);document.getElementById('tm').addEventListener('change',upd);
@@ -459,7 +463,7 @@ if(location.hash==='#demo'){openSh('Компания до 6 человек');doc
 </script>
 <div id="win" role="dialog" aria-modal="true"><div class="wcard" id="wcard"><button class="wx" id="wx" aria-label="Закрыть" data-ev="win_close">×</button>
 <div class="wmain"><div class="wkk">Вы поймали удачу</div><h3>Промокод для вас</h3><div class="wcode wc-f" id="wcode"></div><div class="rows" id="wrows"></div><div class="wrec">Мы добавили его в ваш заказ</div><div class="wcond" id="wcn"></div>
-<div class="wterms" id="terms">Промокод действует на ночи с понедельника по пятницу, дата заезда до 20 декабря включительно. В субботу и воскресенье цена обычная. На одну ночь проживания действует одна скидка. Баня и чан даются к проживанию. К чану или бане в подарок связка дров в любой день.</div>
+<div class="wterms" id="terms">Промокод действует на ночи с понедельника по пятницу, дата заезда до 28 февраля включительно. В субботу, воскресенье и праздники (31 декабря – 9 января) цена обычная. От двух таких ночей действует скидка 15% на проживание, она не складывается с промокодами на сутки. На одну ночь проживания действует одна скидка. Баня и чан даются к проживанию. К чану или бане в подарок связка дров в любой день.</div>
 <div class="wb"><button class="pri" id="wgo" data-ev="win_ok">Отлично</button><button id="wterm" data-ev="win_terms">Условия</button></div></div>
 <div class="wchoose"><div class="wkk">Выберите тариф</div>
 <div class="wsw" id="wsw" data-v="p"><span class="wpill"></span>
@@ -469,14 +473,14 @@ if(location.hash==='#demo'){openSh('Компания до 6 человек');doc
 </div></div>
 <script>
 (function(){
-var YM=113739024,END=new Date('2026-12-20T23:59:59');
+var YM=113739024,END=new Date('2027-02-28T23:59:59');
 var R_='Романтика для пары',K_='Компания до 6 человек';
 var CFG={};
 /* три кода на тариф: имя, скидка за ночь, место (gnote:… подпись, li:N строка списка) */
 CFG[R_]={n2:9900,reg:12000,codes:[['ПАРА',200,'zero:chan'],['СКАЗКА',300,'icon:0'],['УЮТ',400,'light:14,13']]};
 CFG[K_]={n2:13000,reg:15000,codes:[['КОМПАНИЯ',200,'zero:wood'],['ДРУЗЬЯ',300,'fly:60,27'],['ПРАЗДНИК',400,'clock']]};
 var INFO={};[R_,K_].forEach(function(t){CFG[t].codes.forEach(function(c){INFO[c[0]]={t:t,amt:c[1],reg:CFG[t].reg}})});
-var COND='Промокод работает с понедельника по пятницу, до 20 декабря.<br>В субботу и воскресенье не действует';
+var COND='Промокод работает с понедельника по пятницу, до 28 февраля.<br>В субботу, воскресенье и праздники не действует';
 var found={};var TS=[0,200,500,900],KEY='nl_codes4';try{localStorage.removeItem('nl_codes3');localStorage.removeItem(KEY)}catch(e){}
 function save(){}
 /* человек написал в чат: заявка отправлена, коды больше не помним */
@@ -485,7 +489,8 @@ function $(i){return document.getElementById(i)}
 var __seen={},__ord=0;
 function foundOrder(code,extra){if(__seen[code])return 0;__seen[code]=1;__ord++;var n=__ord;try{var tf=(typeof S!=='undefined'&&S&&S.t)||'-',p={code:code,n:n,tariff:tf};for(var k in (extra||{}))p[k]=extra[k];ym(YM,'reachGoal','code_found_'+Math.min(n,3),p);var o={};o['n'+n]=code;ym(YM,'params',{promo_order:o})}catch(e){}return n}
 function ev(n,p){try{ym(YM,'reachGoal',n,p||{});var o={};o[n]=(p&&(p.code||p.label))||1;ym(YM,'params',{promo:o})}catch(e){}}
-function elig(x){var g=x.getDay();return g>=1&&g<=5}
+function isHol(x){return (x.getMonth()===11&&x.getDate()===31)||(x.getMonth()===0&&x.getDate()<=9)}
+function elig(x){var g=x.getDay();return g>=1&&g<=5&&!isHol(x)}
 var NB=' ';
 function sm(a,b){return a===b?'':'<s>'+fmt(a)+'</s> '}
 function names(a){return a.length<2?a.join(''):a.slice(0,-1).join(', ')+' и '+a[a.length-1]}
@@ -494,33 +499,42 @@ window.PROMO={last:null,found:found};
 
 /* ---------- калькулятор ---------- */
 function HP(x){return x.getFullYear()===2027&&x.getMonth()===0&&[3,6,7,8,9].indexOf(x.getDate())>-1}
+/* доплата за гостей: +1000 за каждого сверх включённых, один раз за заезд */
+function gfee(nights){
+ var hol=nights.some(HP),pair=S.t==='Романтика для пары',inc=(pair&&!hol)?2:6,k=Math.max(0,S.g-inc),f=k*1000;
+ $('s_gfrow').style.display=f?'flex':'none';$('s_gfl').textContent='Доплата за гостей, '+k+' × 1'+NB+'000';$('s_gf').textContent=fmt(f);
+ $('gnote_g').textContent=(hol?'В праздничные ночи':'В цене')+(hol?' в цене ':' ')+(inc===2?'2 гостя':'6 гостей')+', за каждого следующего +1'+NB+'000 ₽ один раз за заезд. Дети до 3 лет не считаются';
+ $('gsw').style.display=(pair&&!hol&&S.g>=5)?'block':'none';
+ return f}
 window.calc=function(){
  var t=D[S.t],cf=CFG[S.t],dv=$('dt').value,chan=S.x.chan||0,banya=S.x.banya||0,regExtra=0;
  EX.forEach(function(e){regExtra+=(S.x[e[0]]||0)*e[2]});
  var r={room:null,regRoom:null,sum:regExtra,regSum:regExtra,codes:[],gift:(chan+banya)>0,per:0,applied:[]};
  var exr=$('s_exr');
- if(!dv){$('s_room').textContent='выберите дату';$('s_nights').innerHTML='';$('outn').style.display='none';$('s_roomrow').style.display='flex';$('tsum').textContent='—';exr.style.display=regExtra?'flex':'none';$('s_ex').innerHTML=fmt(regExtra);window.PROMO.last=r;return r}
+ if(!dv){r.gf=gfee([]);$('s_room').textContent='выберите дату';$('s_nights').innerHTML='';$('outn').style.display='none';$('s_roomrow').style.display='flex';$('tsum').textContent='—';exr.style.display=regExtra?'flex':'none';$('s_ex').innerHTML=fmt(regExtra);window.PROMO.last=r;return r}
  var d=new Date(dv+'T12:00:00'),nights=[],i;
  for(i=0;i<S.n;i++){var x=new Date(d);x.setDate(x.getDate()+i);nights.push(x)}
+ r.gf=gfee(nights);
  var hol=nights.some(function(x){return x.getMonth()===0&&x.getDate()<=7&&!HP(x)});
  if(hol){var _o2=new Date(d);_o2.setDate(_o2.getDate()+S.n);r.d=d;r.holiday=true;r.eligStart=false;$('s_room').textContent='уточните у оператора';$('s_nights').innerHTML='';$('s_roomrow').style.display='flex';$('outn').style.display='block';$('outn').textContent='Выезд: '+dow(_o2)+', '+_o2.getDate()+'.'+pad(_o2.getMonth()+1)+', до 12:00';exr.style.display=regExtra?'flex':'none';$('s_ex').innerHTML=fmt(regExtra);$('tsum').textContent='уточните у оператора';window.PROMO.last=r;return r}
  var ok=d<=END;r.d=d;r.okDate=ok;r.eligStart=ok&&elig(d);
  var mine=cf.codes.filter(function(c){return found[c[0]]}),per=TS[mine.length];
  var room=0,reg=0,un=false,usedPer=false,nl=[];
+ var two=ok&&nights.filter(elig).length>=2;
  nights.forEach(function(x,i){var rg=(HP(x)?25000:(x.getDay()===6?t.sat:t.base)),p=rg,e=ok&&elig(x);
-  if(e&&i===1&&elig(nights[0])){p=cf.n2;un=true}else if(e&&per>0){p=rg-per;usedPer=true}
-  reg+=rg;room+=p;nl.push([x,rg,p,e&&i===1&&elig(nights[0])])});
+  if(e&&two){p=Math.round(rg*0.85);un=true}else if(e&&per>0){p=rg-per;usedPer=true}
+  reg+=rg;room+=p;nl.push([x,rg,p,e&&two])});
  r.regRoom=reg;r.room=room;r.un=un;r.per=per;r.usedPer=usedPer;
  if(usedPer){mine.forEach(function(c){r.codes.push(c[0]);r.applied.push(c)})}
- if(un)r.codes.push('НОЧЬ');
+ if(un)r.codes.push('−15%');
  var sets=Math.min(chan,banya);
  if(sets>0&&r.eligStart&&found['ЛЕС']){r.sum=regExtra-sets*2200;r.codes.push('ЛЕС');r.les=true}
  var today=new Date();today.setHours(0,0,0,0);
  nights.forEach(function(x){if(x.getDay()===6){var diff=(x-today)/864e5;if(diff<14)r.near=true;else r.far=true}});
  $('s_room').innerHTML=sm(r.regRoom,r.room)+fmt(r.room);
- var _o=new Date(d);_o.setDate(_o.getDate()+S.n);var MN=['января','февраля','марта','апреля','мая','июня','июля','августа','сентября','октября','ноября','декабря'];$('s_nights').innerHTML=nl.map(function(a,i){return '<div class="sr"><span>Ночь '+(i+1)+' · '+dow(a[0])+', '+a[0].getDate()+' '+MN[a[0].getMonth()]+(a[3]?'<small style="display:block;color:#7FC8A0;font-size:11px;margin-top:2px">вторая ночь со скидкой</small>':'')+'</span><span>'+sm(a[1],a[2])+fmt(a[2])+'</span></div>'}).join('');$('s_roomrow').style.display='none';$('outn').style.display='block';$('outn').textContent='Выезд: '+dow(_o)+', '+_o.getDate()+' '+MN[_o.getMonth()]+', до 12:00';
+ var _o=new Date(d);_o.setDate(_o.getDate()+S.n);var MN=['января','февраля','марта','апреля','мая','июня','июля','августа','сентября','октября','ноября','декабря'];$('s_nights').innerHTML=nl.map(function(a,i){return '<div class="sr"><span>Ночь '+(i+1)+' · '+dow(a[0])+', '+a[0].getDate()+' '+MN[a[0].getMonth()]+(a[3]?'<small style="display:block;color:#7FC8A0;font-size:11px;margin-top:2px">скидка 15%</small>':'')+'</span><span>'+sm(a[1],a[2])+fmt(a[2])+'</span></div>'}).join('');$('s_roomrow').style.display='none';$('outn').style.display='block';$('outn').textContent='Выезд: '+dow(_o)+', '+_o.getDate()+' '+MN[_o.getMonth()]+', до 12:00';
  exr.style.display=regExtra?'flex':'none';$('s_ex').innerHTML=sm(r.regSum,r.sum)+fmt(r.sum);
- $('tsum').innerHTML=sm(r.regRoom+r.regSum,r.room+r.sum)+'≈ '+fmt(r.room+r.sum);
+ $('tsum').innerHTML=sm(r.regRoom+r.regSum+r.gf,r.room+r.sum+r.gf)+'≈ '+fmt(r.room+r.sum+r.gf);
  window.PROMO.last=r;return r};
 
 /* ---------- плашки, подарок, слова ---------- */
@@ -529,23 +543,23 @@ function render(){
  var mine=cf.codes.filter(function(c){return found[c[0]]});
  document.querySelectorAll('#sh [data-c]').forEach(function(c){c.classList.toggle('open',!!found[c.dataset.c])});
  if(r.usedPer)n.push(['pg','Применены промокоды '+names(r.applied.map(function(c){return c[0]})),'Ночь в будни: <s>'+fmt(cf.reg)+'</s> '+fmt(cf.reg-r.per)]);
- if(r.un)n.push(['pg','Вторая ночь по промокоду НОЧЬ',fmt(cf.n2)+' вместо '+fmt(cf.reg)]);
+ if(r.un){n.push(['pg','Скидка 15% за будние ночи','Проживание '+fmt(r.room)+' вместо '+fmt(r.regRoom)]);if(mine.length)n.push(['pn','Промокоды на сутки не складываются','Для вас уже действует скидка 15%, она выгоднее'])}
  if(r.les)n.push(['pg','Баня и чан по промокоду ЛЕС','11'+NB+'800 ₽ вместо 14'+NB+'000 ₽, к проживанию']);
  if(dv&&!r.eligStart){
-  if(mine.length)n.push(['pb','Промокоды на эти даты не действуют','Они работают на ночи с понедельника по пятницу до 20 декабря. Выберите другую дату']);
-  if(found['ЛЕС']&&(S.x.chan||0)>0&&(S.x.banya||0)>0)n.push(['pb','Промокод ЛЕС на эти даты не действует','Баня и чан на ночи пн–пт до 20 декабря'])}
- if(!dv&&(mine.length||found['ЛЕС'])){var nm=mine.map(function(c){return c[0]}).concat(found['ЛЕС']?['ЛЕС']:[]);n.push(['pn',(nm.length>1?'Промокоды ':'Промокод ')+names(nm)+' в вашем заказе','Они сработают на ночи с понедельника по пятницу до 20 декабря. Выберите дату'])}
+  if(mine.length)n.push(['pb','Промокоды на эти даты не действуют','Они работают на ночи с понедельника по пятницу до 28 февраля. Выберите другую дату']);
+  if(found['ЛЕС']&&(S.x.chan||0)>0&&(S.x.banya||0)>0)n.push(['pb','Промокод ЛЕС на эти даты не действует','Баня и чан на ночи пн–пт до 28 февраля'])}
+ if(!dv&&(mine.length||found['ЛЕС'])){var nm=mine.map(function(c){return c[0]}).concat(found['ЛЕС']?['ЛЕС']:[]);n.push(['pn',(nm.length>1?'Промокоды ':'Промокод ')+names(nm)+' в вашем заказе','Они сработают на ночи с понедельника по пятницу до 28 февраля. Выберите дату'])}
  if(r.near)n.push(['pn','Ближайшие субботы, как правило, заняты','Подскажем в чате']);else if(r.far)n.push(['pn','Субботу подтвердит диспетчер','']);
  $('pbn').innerHTML=n.map(function(x){return '<div class="pbx '+x[0]+'"><div class="ptt">'+x[1]+'</div>'+(x[2]?'<div class="pl">'+x[2]+'</div>':'')+'</div>'}).join('');
  var g=$('gift');if(r.gift){g.style.display='block';g.innerHTML='🔥 В подарок: связка дров'}else g.style.display='none';
 }
 var _upd=window.upd;
 loadBusy();window.upd=function(){_upd();try{renderCal()}catch(e){}var r=window.PROMO.last||{};
- var extra=[];if(r.codes&&r.codes.length)extra.push('Промокод: '+r.codes.join(', '));if(r.gift)extra.push('В подарок: связка дров');
+ var extra=[];var cs=(r.codes||[]).filter(function(c){return c!=='−15%'});if(cs.length)extra.push('Промокод: '+cs.join(', '));if((r.codes||[]).indexOf('−15%')>-1)extra.push('Скидка 15% за будние ночи');if(r.gift)extra.push('В подарок: связка дров');
  ['shW','shG'].forEach(function(id){var a=$(id),u=a.getAttribute('href'),k=u.indexOf('text=');if(k<0)return;var txt=decodeURIComponent(u.slice(k+5)),mk='Подскажите, свободна ли дата?',j=txt.lastIndexOf(mk);if(j>-1&&extra.length){txt=txt.slice(0,j)+extra.join('\n')+'\n'+txt.slice(j)}a.setAttribute('href',u.slice(0,k+5)+encodeURIComponent(txt))});
  render();
- if(r.un){var key=S.t;if(window.__n2!==key&&!window.__n2t){window.__n2t=setTimeout(function(){window.__n2t=null;var cr=window.PROMO.last;if(window.__n2===key||!cr||!cr.un||document.activeElement===$('dt'))return;window.__n2=key;ev('code_applied',{code:'НОЧЬ',tariff:S.t});openWin('НОЧЬ')},1200)}}
- if(r.codes&&r.codes.length){var ck=r.codes.join();if(window.__ck!==ck){window.__ck=ck;r.codes.forEach(function(c){if(c!=='НОЧЬ')ev('code_applied',{code:c,tariff:S.t})})}}
+ if(r.un){var key=S.t;if(window.__n2!==key&&!window.__n2t){window.__n2t=setTimeout(function(){window.__n2t=null;var cr=window.PROMO.last;if(window.__n2===key||!cr||!cr.un||document.activeElement===$('dt'))return;window.__n2=key;ev('code_applied',{code:'НОЧЬ',tariff:S.t});openWin('−15%')},1200)}}
+ if(r.codes&&r.codes.length){var ck=r.codes.join();if(window.__ck!==ck){window.__ck=ck;r.codes.forEach(function(c){if(c!=='−15%')ev('code_applied',{code:c,tariff:S.t})})}}
  if(r.gift&&!window.__gf){window.__gf=1;ev('gift_shown',{tariff:S.t})}
  var dv=$('dt').value;if(dv&&!r.eligStart){var rk=dv+'|'+S.t;if(window.__rk!==rk){window.__rk=rk;if(CFG[S.t].codes.some(function(c){return found[c[0]]})||found['ЛЕС'])ev('code_rejected',{tariff:S.t})}}
 };
@@ -568,12 +582,12 @@ window.openSh=function(t){stage=0;cv=null;loadBusy();window.__n2=null;window.__c
 var cur='ЛЕС';
 function rowsFor(code){
  if(code==='ЛЕС')return [['<b style="font-size:22px;font-weight:600;color:#F4EFE6;line-height:1.2">Баня и чан</b><br><small style="color:#9AA3AB">к проживанию</small>','14'+NB+'000','11'+NB+'800']];
- if(code==='НОЧЬ'){var cf=CFG[S.t]||CFG[R_];return [['Вторая ночь',plain(cf.reg),plain(cf.n2)]]}
+ if(code==='−15%'){var l=window.PROMO.last;return [['Проживание',plain(l.regRoom),plain(l.room)]]}
  var i=INFO[code],c2=CFG[i.t],per=TS[c2.codes.filter(function(c){return found[c[0]]}).length];return [['Ночь в будни',plain(i.reg),plain(i.reg-per)]]}
 function openWin(code){cur=code;var card=$('wcard');card.classList.remove('pick');$('terms').classList.remove('on');$('wterm').textContent='Условия';
- $('wcode').textContent=code;$('wcode').className='wcode '+(code==='ЛЕС'?'wc-s':code==='НОЧЬ'||/^(КОМПАНИЯ|ДРУЗЬЯ|ПРАЗДНИК|ИСКРА|ВРЕМЯ)$/.test(code)?'wc-n':'wc-f');
+ $('wcode').textContent=code;$('wcode').className='wcode '+(code==='ЛЕС'?'wc-s':code==='−15%'||/^(КОМПАНИЯ|ДРУЗЬЯ|ПРАЗДНИК|ИСКРА|ВРЕМЯ)$/.test(code)?'wc-n':'wc-f');
  $('wrows').innerHTML=rowsFor(code).map(function(x){return '<div class="wrow"><span>'+x[0]+'</span><div class="wpp"><s>'+x[1]+NB+'₽</s><b>'+x[2]+NB+'₽</b></div></div><div class="wgl"></div>'}).join('');
- $('wcn').innerHTML=COND;$('wgo').textContent='Отлично';
+ $('wcn').innerHTML=code==='−15%'?'Скидка действует от двух ночей с понедельника по пятницу, до 28 февраля.<br>Суббота, воскресенье и праздники по обычной цене':COND;$('wgo').textContent='Отлично';
  var rec=card.querySelector('.wrec');rec.textContent='Мы добавили его в ваш заказ';
  if(INFO[code]){var have=CFG[INFO[code].t].codes.filter(function(c){return found[c[0]]}).map(function(c){return c[0]});if(have.length>1)rec.textContent='Мы добавили его в ваш заказ. Теперь применены '+names(have)}
  var w=$('win');w.classList.remove('on');void w.offsetWidth;card.style.animation='none';void card.offsetWidth;card.style.animation='';
@@ -597,8 +611,10 @@ function loadBusy(){if(busyOK&&Date.now()-busyT<60000)return;var c=window.AbortC
  fetch(ICS_URL,c?{signal:c.signal,cache:'no-store'}:{cache:'no-store'}).then(function(r){window.__bst=r.status+' '+(r.headers.get('content-type')||'');return r.text()}).then(function(t){clearTimeout(tm);if(t.indexOf('BEGIN:VCALENDAR')<0){useSnap('bad_body');return}BUSY=parseBusy(t);busyOK=true;busyT=Date.now();window.__bsnap='';try{ev('busy_ok',{label:'v7',n:Object.keys(BUSY).length})}catch(e){}try{renderCal()}catch(e){}}).catch(function(er){clearTimeout(tm);useSnap(String(er&&er.message||er))})}
 function isBusy(d){return BUSY[ymd(d)]===1}
 function firstBusy(s){for(var i=0;i<400;i++){var x=addD(s,i);if(isBusy(x))return x}return null}
+$('gsw_b').addEventListener('click',function(){var keep={n:S.n,g:S.g,x:S.x,kids:S.kids},dv=$('dt').value,tm=$('tm').value;
+ window.openSh(K_);S.n=keep.n;S.g=keep.g;S.x=keep.x;S.kids=keep.kids;$('dt').value=dv;$('tm').value=tm;if(dv){var a=new Date(dv+'T12:00:00');cv=new Date(a.getFullYear(),a.getMonth(),1)}window.upd()});
 function endOk(st,d){var fb=firstBusy(st);return !fb||d<=fb}
-function setStay(start,n){S.n=Math.max(1,Math.min(7,n));$('dt').value=ymd(start);window.upd()}
+function setStay(start,n){S.n=Math.max(1,Math.min(30,n));$('dt').value=ymd(start);window.upd()}
 function renderCal(){var box=$('cal');if(!box)return;var dv=$('dt').value,st=dv?day0(new Date(dv+'T12:00:00')):null,en=st?addD(st,S.n):null,today=day0(new Date());
  if(!cv){cv=new Date(today.getFullYear(),today.getMonth(),1)}
  var y=cv.getFullYear(),m=cv.getMonth(),first=new Date(y,m,1),lead=(first.getDay()+6)%7,dim=new Date(y,m+1,0).getDate(),h='';
@@ -608,25 +624,23 @@ function renderCal(){var box=$('cal');if(!box)return;var dv=$('dt').value,st=dv?
  for(var i=0;i<lead;i++)h+='<div></div>';
  for(var d=1;d<=dim;d++){var c=day0(new Date(y,m,d)),cls='cal-d',past=c<today,busy=isBusy(c),blocked=false;
   if(c.getDay()===6)cls+=' cal-sa';if(past)cls+=' cal-mu';if(+c===+today)cls+=' cal-td';
-  if(!past){if(stage===1&&st&&c>st){if(!endOk(st,c)){blocked=true;cls+=busy?' cal-bz':' cal-nx'}}else if(busy){blocked=true;cls+=' cal-bz'}}
+  if(!past&&busy){cls+=' cal-bz';blocked=!(stage===1&&st&&c>st&&endOk(st,c))}
   if(st){if(+c===+st)cls+=' cal-st';else if(en&&+c===+en)cls+=' cal-en';else if(en&&c>st&&c<en)cls+=' cal-in'}
   h+='<button type="button" class="'+cls+'" data-cd="'+ymd(c)+'"'+((past||blocked)?' disabled':'')+'>'+d+'</button>'}
  h+='</div><div class="cal-t" id="cth">';
  if(!st)h+='Нажмите день заезда';
  else if(stage===1)h+='Заезд '+st.getDate()+' '+MG[st.getMonth()]+'. Теперь нажмите день выезда или другой день заезда';
- else{var cf=false;for(var q=0;q<S.n;q++){if(isBusy(addD(st,q)))cf=true}h+=st.getDate()+' '+MG[st.getMonth()]+' — '+en.getDate()+' '+MG[en.getMonth()]+', ночей: '+S.n+'.'+(cf?' <b style="color:#F2A395">В эти даты есть занятая ночь, напишите нам, уточним.</b>':' Нажмите любую дату, чтобы выбрать заново')}
+ else{var cf=false;for(var q=0;q<S.n;q++){if(isBusy(addD(st,q)))cf=true}h+=st.getDate()+' '+MG[st.getMonth()]+' — '+en.getDate()+' '+MG[en.getMonth()]+', ночей: '+S.n+'.'+(cf?' <b style="color:#F2A395">В эти даты есть занятая ночь, напишите нам, уточним.</b>':' Нажмите день заезда ещё раз, чтобы убрать выбор')}
  box.innerHTML=h+'</div>'+(busyOK?'<div class="cal-lg"><i class="cal-sw"></i>занято. Нужной даты нет? Напишите нам в чат</div>':(busyFail?'<div class="cal-lg">Занятость сейчас не загрузилась, свободные даты уточним в чате</div>':''))}
 document.addEventListener('click',function(e){var nb=e.target.closest&&e.target.closest('#sh [data-k="n"]');if(nb)stage=0},true);
 document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('#cal button');if(!b)return;e.preventDefault();
  if(b.dataset.cn){cv=new Date(cv.getFullYear(),cv.getMonth()+(+b.dataset.cn),1);renderCal();return}
  if(!b.dataset.cd)return;var d=day0(new Date(b.dataset.cd+'T12:00:00')),dv=$('dt').value,st=dv?day0(new Date(dv+'T12:00:00')):null;
- if(stage===1&&st&&d>st){if(!endOk(st,d))return}else if(isBusy(d))return;
+ if(st&&+d===+st){stage=0;S.n=1;$('dt').value='';window.upd();return}
+ var asEnd=stage===1&&st&&d>st&&endOk(st,d)&&Math.round((d-st)/864e5)<=30;
+ if(!asEnd&&isBusy(d))return;
  ev('btn_click',{label:'cal_day',tariff:S.t||''});
- if(stage===1&&st){
-  if(+d===+st){stage=0;renderCal()}
-  else if(d<st){stage=1;setStay(d,1)}
-  else{stage=0;setStay(st,Math.round((d-st)/864e5))}
- }else{stage=1;setStay(d,1)}
+ if(asEnd){stage=0;setStay(st,Math.round((d-st)/864e5))}else{stage=1;setStay(d,1)}
 },true);
 
 ['input','change'].forEach(function(n){$('dt').addEventListener(n,function(){window.upd()})});$('tm').addEventListener('change',function(){window.upd()});
